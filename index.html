@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma de ONGs</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo" aria-label="Ir para a página inicial" title="Início">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+        <defs>
+          <linearGradient id="gH" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#0a66c2"/>
+            <stop offset="100%" stop-color="#004999"/>
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="12" fill="url(#gH)"/>
+        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="40" fill="#ffffff">V</text>
+      </svg>
+    </a>
+    <h1>Plataforma de ONGs</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero hero--gradient">
+      <div class="container">
+        <div class="hero__content">
+          <h2>Engaje sua empresa no impacto social</h2>
+          <p>Conectamos organizações e pessoas para transformar realidades. Crie programas de voluntariado e apoio a causas com facilidade.</p>
+          <div class="hero__actions">
+            <a href="projetos.html" class="btn btn--primary">Ver Projetos</a>
+            <a href="cadastro.html" class="btn btn--ghost">Cadastrar ONG</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como ajudamos -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section__title">Como ajudamos</h3>
+        <div class="grid grid-3">
+          <article class="feature">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-people"/></svg></div>
+            <h4>Engajamento de colaboradores</h4>
+            <p>Ative o voluntariado corporativo e aumente o engajamento com ações sociais relevantes.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-heart"/></svg></div>
+            <h4>Curadoria de causas</h4>
+            <p>Seleção de projetos confiáveis e alinhados aos valores da sua empresa.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-check"/></svg></div>
+            <h4>Gestão simples</h4>
+            <p>Ferramentas para acompanhar métricas, participação e resultados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impacto em números -->
+    <section class="section section--alt" aria-labelledby="impacto-title">
+      <div class="container">
+        <h3 id="impacto-title" class="section__title">Impacto em números</h3>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><span class="stat__num">+250</span><span class="stat__label">ONGs conectadas</span></div>
+          <div class="stat" role="listitem"><span class="stat__num">+8k</span><span class="stat__label">Voluntários</span></div>
+          <div class="stat" role="listitem"><span class="stat__num">+120</span><span class="stat__label">Projetos ativos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personas -->
+    <section class="section" aria-labelledby="personas-title">
+      <div class="container">
+        <h3 id="personas-title" class="section__title">Para quem é?</h3>
+        <div class="grid grid-3 personas">
+          <article class="feature persona" aria-labelledby="p-admin-t">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-impact"/></svg></div>
+            <h4 id="p-admin-t">Administradores</h4>
+            <p>Gerencie projetos, equipes e acompanhe indicadores em um painel completo.</p>
+            <a href="#" class="btn btn--primary" aria-label="Saiba mais para administradores">Saiba mais</a>
+          </article>
+          <article class="feature persona" aria-labelledby="p-vol-t">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-people"/></svg></div>
+            <h4 id="p-vol-t">Voluntários</h4>
+            <p>Encontre ações, inscreva-se e acompanhe sua participação com facilidade.</p>
+            <a href="#" class="btn btn--primary" aria-label="Saiba mais para voluntários">Saiba mais</a>
+          </article>
+          <article class="feature persona" aria-labelledby="p-doa-t">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-heart"/></svg></div>
+            <h4 id="p-doa-t">Doadores</h4>
+            <p>Doe com transparência para projetos confiáveis e acompanhe o impacto.</p>
+            <a href="#" class="btn btn--primary" aria-label="Saiba mais para doadores">Saiba mais</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="section section--alt" aria-labelledby="func-title">
+      <div class="container">
+        <h3 id="func-title" class="section__title">Funcionalidades principais</h3>
+        <div class="grid grid-3">
+          <article class="feature" aria-labelledby="f-dash-t">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-impact"/></svg></div>
+            <h4 id="f-dash-t">Dashboard</h4>
+            <p>Visão geral de participação, doações e progresso dos projetos.</p>
+          </article>
+          <article class="feature" aria-labelledby="f-doa-t">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-heart"/></svg></div>
+            <h4 id="f-doa-t">Doações</h4>
+            <p>Fluxo seguro e simples para apoiar financeiramente as iniciativas.</p>
+          </article>
+          <article class="feature" aria-labelledby="f-proj-t">
+            <div class="feature__icon" aria-hidden="true"><svg width="28" height="28"><use href="assets/img/icons.svg#icon-check"/></svg></div>
+            <h4 id="f-proj-t">Projetos</h4>
+            <p>Catálogo com filtros e detalhes para descobrir e acompanhar ações.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parceiros -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section__title">Nossos parceiros</h3>
+        <div class="partners">
+          <div class="partner"></div>
+          <div class="partner"></div>
+          <div class="partner"></div>
+          <div class="partner"></div>
+          <div class="partner"></div>
+          <div class="partner"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section section--alt">
+      <div class="container">
+        <h3 class="section__title">Depoimentos</h3>
+        <div class="grid grid-2">
+          <blockquote class="testimonial">
+            <p>“A plataforma nos ajudou a estruturar ações com grande adesão dos colaboradores.”</p>
+            <cite>— Maria Silva, RH</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“Encontramos projetos sérios e alinhados ao nosso propósito.”</p>
+            <cite>— João Souza, Diretor</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta">
+      <div class="container">
+        <h3>Pronto para impulsionar seu impacto social?</h3>
+        <a href="cadastro.html" class="btn btn--primary">Fale com a gente</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Plataforma de ONGs. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
